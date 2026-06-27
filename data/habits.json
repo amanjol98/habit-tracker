@@ -1,0 +1,19 @@
+{
+    "Habits": [
+        {
+            "title": "Ходьба",
+            "id": 4,
+            "is_done": false,
+            "last_completed_date": "",
+            "streak": 0
+        },
+        {
+            "title": "Разминка каждый день",
+            "id": 5,
+            "is_done": false,
+            "last_completed_date": "",
+            "streak": 0
+        }
+    ],
+    "NextID": 5
+}
